@@ -5,13 +5,15 @@ Java and Bedrock players on the same server.
 
 | | | |
 |---|---|---|
-| ![The Burnts](cards/burnts.png) | ![The Fire Knights](cards/fire-knights.png) | ![The Big One](cards/fireball.png) |
+| ![Burnt](cards/burnt.png) | ![Soul Fire Burnt](cards/soul-fire-burnt.png) | ![Ashes](cards/ashes.png) |
+| ![Brick Burnt](cards/brick-burnt.png) | ![Iron Knight](cards/iron-knight.png) | ![Soul Fire Knight](cards/soul-fire-knight.png) |
+| ![Rusted Knight](cards/rusted-knight.png) | ![Gilded Knight](cards/gilded-knight.png) | ![The Big One](cards/the-big-one.png) |
 
 ## Who's who
 
 **The Burnts** fight exactly like a normal blaze. When the fire climbs up their rods, they're about to shoot.
 
-- **Burnt** is coal, **Soul Fire Burnt** burns blue, **Ashes** has nearly gone out, and **Fortress Brick Burnt** matches the walls.
+- **Burnt** is coal, **Soul Fire Burnt** burns blue, **Ashes** has nearly gone out, and **Brick Burnt** matches the walls.
 
 **The Fire Knights** are empty armor with a fire inside, and no legs. They come in iron, soul fire, rusted and gilded.
 
